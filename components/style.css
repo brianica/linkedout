@@ -1,0 +1,89 @@
+:root {
+  color-scheme: light dark;
+  font: 14px/1.5 system-ui, sans-serif;
+}
+/* Chrome gives extension pages body { font-size: 75% }; undo that. */
+body { margin: 0; font-size: 1rem; }
+main { padding: 16px; }
+header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 16px; }
+h1 { font-size: 18px; margin: 0; }
+a { color: light-dark(#0f766e, #5eead4); }
+form { display: flex; flex-direction: column; gap: 8px; }
+p { margin: 0; }
+.status { font-weight: 600; }
+.url { overflow-wrap: anywhere; }
+input, button { font: inherit; padding: 8px 10px; border-radius: 6px; }
+input { border: 1px solid GrayText; }
+button { border: 0; background: #0f766e; color: #fff; cursor: pointer; }
+button:disabled { opacity: 0.5; cursor: default; }
+[role='alert'] { color: #c62828; }
+label { display: flex; flex-direction: column; gap: 4px; }
+.secondary { background: transparent; color: inherit; border: 1px solid GrayText; }
+.note { opacity: 0.7; }
+section { margin-top: 24px; display: flex; flex-direction: column; gap: 8px; }
+h2 { font-size: 15px; margin: 0; }
+textarea { font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid GrayText; resize: vertical; }
+ul { list-style: none; margin: 0; padding: 0; }
+.row { display: flex; flex-direction: row; gap: 8px; }
+.row input { flex: 1; min-width: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chips li { border: 1px solid GrayText; border-radius: 999px; padding: 2px 4px 2px 10px; overflow-wrap: anywhere; }
+.chips button { background: none; color: inherit; padding: 0 6px; }
+.suggestions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.suggestions span { opacity: 0.7; font-size: 12px; }
+.suggestions button { background: none; color: inherit; border: 1px dashed GrayText; border-radius: 999px; padding: 2px 10px; overflow-wrap: anywhere; text-align: left; }
+.notes li { border-top: 1px solid color-mix(in srgb, GrayText 40%, transparent); padding: 8px 0; }
+time { opacity: 0.7; font-size: 12px; }
+.text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.actions { display: flex; gap: 12px; align-items: center; }
+.wrap { flex-wrap: wrap; gap: 8px; }
+details { display: flex; flex-direction: column; }
+summary { cursor: pointer; opacity: 0.7; }
+.tool { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; margin-top: 8px; }
+.tool .row { align-self: stretch; }
+.link { background: none; color: inherit; opacity: 0.7; padding: 0; text-decoration: underline; }
+.avatar { flex: none; border-radius: 50%; object-fit: cover; display: inline-flex; align-items: center;
+  justify-content: center; background: color-mix(in srgb, GrayText 35%, transparent); }
+.photo { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.upload { cursor: pointer; border: 1px solid GrayText; border-radius: 6px; padding: 6px 10px; position: relative; }
+.upload:focus-within { outline: 2px solid #0f766e; }
+.upload input { position: absolute; inset: 0; opacity: 0; width: 100%; cursor: pointer; }
+.savebar { position: sticky; bottom: 0; display: flex; align-items: center; gap: 12px; margin-top: 16px;
+  padding: 10px 0; background: Canvas; border-top: 1px solid color-mix(in srgb, GrayText 40%, transparent); }
+.savebar button[type='submit'] { flex: 1; }
+.notice { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-weight: 600; }
+select { font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid GrayText; }
+.who > div { display: flex; flex-direction: column; min-width: 0; overflow-wrap: anywhere; }
+.who strong { font-size: 16px; }
+.badge { font-size: 12px; font-weight: 600; border-radius: 999px; padding: 0 8px; border: 1px solid GrayText; }
+.badge.yes { border-color: light-dark(#0f766e, #5eead4); color: light-dark(#0f766e, #5eead4); }
+dl { margin: 12px 0; display: flex; flex-direction: column; gap: 6px; }
+dl div { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 8px; }
+dt { opacity: 0.7; overflow-wrap: anywhere; }
+dd { margin: 0; overflow-wrap: anywhere; display: flex; flex-direction: column; }
+.row > .secondary { flex: 1; }
+.savebar .done { flex: 1; }
+.who { display: flex; gap: 12px; align-items: center; }
+.who .badge { align-self: flex-start; }
+.card { display: flex; flex-direction: column; gap: 10px; }
+.card section, .card details.linkedin { margin: 0; padding: 10px 12px; border-radius: 10px;
+  border: 1px solid color-mix(in srgb, GrayText 35%, transparent); }
+/* LinkedIn's own details: there to read, kept small so yours stand out. */
+.linkedin { font-size: 12.5px; line-height: 1.4; overflow-wrap: anywhere; }
+.linkedin summary { font-weight: 600; margin-bottom: 4px; }
+.linkedin .row { justify-content: space-between; align-items: center; margin-top: 8px; }
+.linkedin .row > .secondary { flex: none; padding: 4px 10px; }
+.head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.head .link { font-size: 12.5px; }
+.card dl { margin: 0; gap: 4px; }
+.card dt, .card dd { font-size: 13px; }
+.card dd { align-items: flex-start; }
+fieldset { border: 0; padding: 0; margin: 8px 0 0; display: flex; flex-direction: column; gap: 8px; min-width: 0; }
+legend { font-weight: 600; font-size: 15px; padding: 0; margin-bottom: 8px; }
+fieldset.compact { gap: 4px; font-size: 12.5px; }
+fieldset.compact label { display: grid; grid-template-columns: 92px minmax(0, 1fr); align-items: center; gap: 8px; }
+fieldset.compact input, fieldset.compact select { padding: 4px 8px; font-size: 12.5px; }
+.row > button[type='submit'] { flex: 1; }
+.welcome { display: flex; flex-direction: column; gap: 12px; max-width: 520px; }
+.welcome ul { display: flex; flex-direction: column; gap: 10px; }
+h3 { font-size: 14px; margin: 0; }

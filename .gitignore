@@ -1,0 +1,11 @@
+node_modules/
+.output/
+.wxt/
+.DS_Store
+samples/
+.env*
+!.env.example
+# Files with real people in them
+Connections.csv
+metnotes-backup-*.json
+linkedout-backup-*.json

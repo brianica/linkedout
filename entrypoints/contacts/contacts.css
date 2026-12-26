@@ -1,0 +1,31 @@
+.contacts { display: grid; grid-template-columns: minmax(220px, 320px) minmax(0, 1fr); height: 100vh; }
+nav { display: flex; flex-direction: column; gap: 8px; padding: 16px; overflow-y: auto;
+  border-right: 1px solid color-mix(in srgb, GrayText 40%, transparent); }
+nav header { margin-bottom: 8px; flex-wrap: wrap; gap: 8px; align-items: center; }
+nav header button { white-space: nowrap; }
+.contacts > main { overflow-y: auto; }
+.contacts > main > * { max-width: 560px; }
+.contacts > main > h2 { font-size: 20px; margin-bottom: 4px; }
+input[type='search'], select { font: inherit; padding: 8px 10px; border-radius: 6px; border: 1px solid GrayText; }
+.people button { width: 100%; display: flex; gap: 10px; align-items: center; text-align: left;
+  background: none; color: inherit; border-radius: 6px; overflow-wrap: anywhere; }
+.people div { display: flex; flex-direction: column; min-width: 0; }
+.people button[aria-current='true'] { background: color-mix(in srgb, #0f766e 25%, transparent); }
+.people span, .people small { opacity: 0.7; }
+.people span.badge { align-self: flex-start; opacity: 1; }
+.contacts > main > p, .contacts > main > .upload { display: block; width: fit-content; margin: 12px 0; }
+.contacts > main > button { margin-top: 8px; }
+.people small.flag { color: light-dark(#b26a00, #ffb74d); opacity: 1; }
+.trash li { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 8px 0;
+  border-bottom: 1px solid color-mix(in srgb, GrayText 40%, transparent); overflow-wrap: anywhere; }
+.contacts > main > button { display: block; }
+.summary { list-style: disc; padding-left: 20px; }
+.people { flex: none; }
+.danger { background: transparent; color: #e53935; border: 1px solid #e53935; }
+/* Side by side when there is room; groups and notes first when there isn't. */
+.contacts > main > .editor, .contacts > main > .savebar { max-width: 1000px; }
+.editor { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px; margin-top: 16px; }
+.editor-side, .editor-main { flex: 1 1 320px; min-width: 0; }
+.editor-side > section:first-child { margin-top: 0; }
+.title { display: flex; flex-direction: column; gap: 4px; }
+.editor .danger { align-self: flex-start; margin-top: 8px; font-size: 12.5px; padding: 4px 10px; }
